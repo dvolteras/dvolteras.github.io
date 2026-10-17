@@ -1,4 +1,4 @@
-<img width="468" height="40" alt="image" src="https://github.com/user-attachments/assets/3c4f1c09-029b-4e44-a626-62b0b41dfb6a" />---
+---
 layout: page
 permalink: /cv/
 title: CV
