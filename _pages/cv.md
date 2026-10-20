@@ -26,7 +26,7 @@ Deep generative modelling · Representation and self-supervised learning · Dyna
 Single-cell genomics · Perturbational data (Perturb-seq, signalling interventions) · Gene regulatory networks · Cellular dynamics and trajectory inference · Developmental biology · Lineage tracing · Metabolic RNA labelling
 
 **Programming &amp; Computing**<br>
-Python (PyTorch, NumPy, SciPy, Scikit-learn, Scanpy, scVI-tools) · Distributed multi-GPU training · Large-scale numerical simulation · SLURM/HPC · Linux/Bash · Git/GitHub · Julia · R 
+Python (PyTorch, NumPy, SciPy, Scikit-learn, Scanpy, scVI-tools) · Distributed multi-GPU training · Large-scale numerical simulation · SLURM/HPC · Linux/Bash · Git/GitHub · Julia · R · agentic AI workflows
 
 ## Research Experience
 
