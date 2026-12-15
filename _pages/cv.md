@@ -39,7 +39,7 @@ _Developmental Dynamics Laboratory — Dr James Briscoe · Mar 2025 – Present_
 - Led development of a stochastic modelling and inference framework for gene regulatory mechanisms from time-resolved single-cell transcriptomics, integrating metabolic RNA labelling and developmental time information. [Related research →]({{ '/research/gene-regulation-from-cellular-variability/' | relative_url }})
 - Built and optimised scalable ML and numerical simulation pipelines on HPC infrastructure, including distributed multi-GPU training on large-scale single-cell datasets.
 - Designed systematic evaluation strategies for held-out out-of-distribution conditions, cell state shifts and temporal dynamics, to assess model robustness and biological generalisability.
-- Developed large-scale data processing pipelines for quality control, normalisation and integration across heterogeneous experimental conditions. 
+- Developed large-scale data processing pipelines for quality control, normalisation and integration across heterogeneous experimental conditions.
 - Exploring predictive representation learning approaches for cellular perturbation response from high-dimensional interventional single-cell data. [Related research →]({{ '/research/learning-cellular-responses-to-perturbation/' | relative_url }})
 - Led a team in a Data Science Hackathon, benchmarking model performance in dimensionality reduction methods for single-cell data.
 - Supervised a visiting PhD student on stochastic modelling and inference of gene regulation from single-cell transcriptomics data.
